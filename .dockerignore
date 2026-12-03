@@ -1,0 +1,24 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Version control and Python artifacts
+.git
+.gitignore
+**/__pycache__
+**/*.py[cod]
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.venv
+venv
+
+# Frontend build artifacts / dependencies
+frontend/node_modules
+frontend/dist
+
+# Runtime data is mounted as a volume; do not send it in image build context
+data
+**/*.duckdb
+.DS_Store

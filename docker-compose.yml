@@ -1,0 +1,160 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-tsetmc_options}
+      POSTGRES_USER: ${POSTGRES_USER:-tsetmc_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-tsetmc_user} -d ${POSTGRES_DB:-tsetmc_options}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+    networks:
+      - tsetmc_net
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?Set DJANGO_SECRET_KEY in .env}
+      DJANGO_DEBUG: ${DJANGO_DEBUG:-True}
+      DJANGO_ALLOWED_HOSTS: ${DJANGO_ALLOWED_HOSTS:-localhost,127.0.0.1,backend}
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173}
+      POSTGRES_DB: ${POSTGRES_DB:-tsetmc_options}
+      POSTGRES_USER: ${POSTGRES_USER:-tsetmc_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_HOST: db
+      POSTGRES_PORT: 5432
+      DATABASE_URL: postgresql://${POSTGRES_USER:-tsetmc_user}:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/${POSTGRES_DB:-tsetmc_options}
+      DATA_ROOT: /app/data
+      RAW_DATA_DIR: /app/data/raw
+      PARQUET_DATA_DIR: /app/data/parquet
+      FIXTURES_DIR: /app/data/fixtures
+      QUALITY_REPORTS_DIR: /app/data/quality
+      TSETMC_BASE_URL: ${TSETMC_BASE_URL:-https://cdn.tsetmc.com}
+      TSETMC_WEB_URL: ${TSETMC_WEB_URL:-https://main.tsetmc.com}
+      CRAWLER_RATE_LIMIT_RPS: ${CRAWLER_RATE_LIMIT_RPS:-2.0}
+      CRAWLER_MAX_RETRIES: ${CRAWLER_MAX_RETRIES:-5}
+      CRAWLER_TIMEOUT_SECONDS: ${CRAWLER_TIMEOUT_SECONDS:-20.0}
+      CRAWLER_INITIAL_LOOKBACK_DAYS: ${CRAWLER_INITIAL_LOOKBACK_DAYS:-90}
+      CRAWLER_START_JALALI_YEAR: ${CRAWLER_START_JALALI_YEAR:-1402}
+      CRAWLER_TICK_CONCURRENCY: ${CRAWLER_TICK_CONCURRENCY:-4}
+      CRAWLER_DISCOVER_ALL_OPTION_UNDERLYINGS: ${CRAWLER_DISCOVER_ALL_OPTION_UNDERLYINGS:-True}
+      CRAWLER_ENFORCE_MARKET_HOURS_GUARD: ${CRAWLER_ENFORCE_MARKET_HOURS_GUARD:-False}
+      AUTO_SEED_FIXTURE: ${AUTO_SEED_FIXTURE:-False}
+      AUTO_RESTORE_SNAPSHOT: ${AUTO_RESTORE_SNAPSHOT:-True}
+      LIVE_SYNC_ON_STARTUP: ${LIVE_SYNC_ON_STARTUP:-True}
+      AUTO_CATCHUP_ON_VISIT: ${AUTO_CATCHUP_ON_VISIT:-True}
+      AUTO_CATCHUP_COOLDOWN_SECONDS: ${AUTO_CATCHUP_COOLDOWN_SECONDS:-300}
+      AUTO_CATCHUP_MAX_DAYS: ${AUTO_CATCHUP_MAX_DAYS:-14}
+      EMAIL_PROVIDER: ${EMAIL_PROVIDER:-auto}
+      EMAIL_API_KEY: ${EMAIL_API_KEY:-}
+      DEFAULT_FROM_EMAIL: ${DEFAULT_FROM_EMAIL:-noreply@tsetmc-options.local}
+      EMAIL_FROM_NAME: ${EMAIL_FROM_NAME:-TSETMC Options Terminal}
+      OTP_EXPIRY_MINUTES: ${OTP_EXPIRY_MINUTES:-10}
+      OTP_RESEND_COOLDOWN_SECONDS: ${OTP_RESEND_COOLDOWN_SECONDS:-60}
+    ports:
+      - "${APP_BIND_ADDRESS:-127.0.0.1}:8000:8000"
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health/ready/"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+    networks:
+      - tsetmc_net
+
+  worker:
+    profiles:
+      - worker
+    build:
+      context: .
+      dockerfile: worker/Dockerfile
+    restart: unless-stopped
+    command: ["python", "-m", "crawler.daemon", "--mode", "online"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-tsetmc_options}
+      POSTGRES_USER: ${POSTGRES_USER:-tsetmc_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_HOST: db
+      POSTGRES_PORT: 5432
+      DATABASE_URL: postgresql://${POSTGRES_USER:-tsetmc_user}:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/${POSTGRES_DB:-tsetmc_options}
+      DATA_ROOT: /app/data
+      RAW_DATA_DIR: /app/data/raw
+      PARQUET_DATA_DIR: /app/data/parquet
+      FIXTURES_DIR: /app/data/fixtures
+      QUALITY_REPORTS_DIR: /app/data/quality
+      TSETMC_BASE_URL: ${TSETMC_BASE_URL:-https://cdn.tsetmc.com}
+      TSETMC_WEB_URL: ${TSETMC_WEB_URL:-https://main.tsetmc.com}
+      CRAWLER_RATE_LIMIT_RPS: ${CRAWLER_RATE_LIMIT_RPS:-2.0}
+      CRAWLER_MAX_RETRIES: ${CRAWLER_MAX_RETRIES:-5}
+      CRAWLER_TIMEOUT_SECONDS: ${CRAWLER_TIMEOUT_SECONDS:-20.0}
+      CRAWLER_INITIAL_LOOKBACK_DAYS: ${CRAWLER_INITIAL_LOOKBACK_DAYS:-90}
+      CRAWLER_START_JALALI_YEAR: ${CRAWLER_START_JALALI_YEAR:-1402}
+      CRAWLER_TICK_CONCURRENCY: ${CRAWLER_TICK_CONCURRENCY:-4}
+      CRAWLER_DISCOVER_ALL_OPTION_UNDERLYINGS: ${CRAWLER_DISCOVER_ALL_OPTION_UNDERLYINGS:-True}
+      CRAWLER_DAILY_CLOSE_HOUR_TEHRAN: ${CRAWLER_DAILY_CLOSE_HOUR_TEHRAN:-13}
+      CRAWLER_DAILY_CLOSE_MINUTE_TEHRAN: ${CRAWLER_DAILY_CLOSE_MINUTE_TEHRAN:-5}
+      CRAWLER_ENFORCE_MARKET_HOURS_GUARD: ${CRAWLER_ENFORCE_MARKET_HOURS_GUARD:-False}
+      AUTO_SEED_FIXTURE: ${AUTO_SEED_FIXTURE:-False}
+      AUTO_RESTORE_SNAPSHOT: ${AUTO_RESTORE_SNAPSHOT:-True}
+      LIVE_SYNC_ON_STARTUP: ${LIVE_SYNC_ON_STARTUP:-True}
+      AUTO_CATCHUP_ON_VISIT: ${AUTO_CATCHUP_ON_VISIT:-True}
+      AUTO_CATCHUP_COOLDOWN_SECONDS: ${AUTO_CATCHUP_COOLDOWN_SECONDS:-300}
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      db:
+        condition: service_healthy
+      backend:
+        condition: service_healthy
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+    networks:
+      - tsetmc_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-/api}
+    restart: unless-stopped
+    ports:
+      - "${APP_BIND_ADDRESS:-127.0.0.1}:3000:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - tsetmc_net
+
+volumes:
+  postgres_data:
+
+networks:
+  tsetmc_net:
+    driver: bridge

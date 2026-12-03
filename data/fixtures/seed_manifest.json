@@ -1,0 +1,2526 @@
+{
+  "generated_at": "2026-11-25T16:32:29.158181Z",
+  "reference_date": "2025-02-19",
+  "trading_dates": [
+    "20250215",
+    "20250216",
+    "20250217",
+    "20250218",
+    "20250219"
+  ],
+  "underlyings": [
+    {
+      "ticker": "فولاد",
+      "name_fa": "فولاد مبارکه اصفهان",
+      "name_en": "Mobarakeh Steel",
+      "ins_code": "46348559193224090",
+      "sector": "فلزات اساسی",
+      "last_price": 4846,
+      "prev_close": 4815,
+      "daily_volume": 748000,
+      "daily_value": 3613876000
+    },
+    {
+      "ticker": "خودرو",
+      "name_fa": "ایران خودرو",
+      "name_en": "Iran Khodro",
+      "ins_code": "65883838195688438",
+      "sector": "خودرو و ساخت قطعات",
+      "last_price": 3126,
+      "prev_close": 3094,
+      "daily_volume": 972000,
+      "daily_value": 3022852500
+    },
+    {
+      "ticker": "شستا",
+      "name_fa": "سرمایه گذاری تامین اجتماعی",
+      "name_en": "Shasta Social Security Inv.",
+      "ins_code": "2400322364771558",
+      "sector": "شرکتهای چند رشته ای صنعتی",
+      "last_price": 1640,
+      "prev_close": 1618,
+      "daily_volume": 1188500,
+      "daily_value": 1937680000
+    },
+    {
+      "ticker": "فملی",
+      "name_fa": "ملی صنایع مس ایران",
+      "name_en": "National Iranian Copper",
+      "ins_code": "35425587644337450",
+      "sector": "فلزات اساسی",
+      "last_price": 7430,
+      "prev_close": 7418,
+      "daily_volume": 985500,
+      "daily_value": 7320060000
+    },
+    {
+      "ticker": "خساپا",
+      "name_fa": "سایپا",
+      "name_en": "SAIPA",
+      "ins_code": "44891482026867833",
+      "sector": "خودرو و ساخت قطعات",
+      "last_price": 4432.0,
+      "prev_close": 4397,
+      "daily_volume": 10169244,
+      "daily_value": 45070089408.0
+    },
+    {
+      "ticker": "وبملت",
+      "name_fa": "بانک ملت",
+      "name_en": "Bank Mellat",
+      "ins_code": "778253364357513",
+      "sector": "بانکها و موسسات اعتباری",
+      "last_price": 2373,
+      "prev_close": 2378,
+      "daily_volume": 974500,
+      "daily_value": 2314964000
+    },
+    {
+      "ticker": "وتجارت",
+      "name_fa": "بانک تجارت",
+      "name_en": "Tejarat Bank",
+      "ins_code": "32097828799138957",
+      "sector": "بانکها و موسسات اعتباری",
+      "last_price": 5898.0,
+      "prev_close": 5851,
+      "daily_volume": 14003866,
+      "daily_value": 82594801668.0
+    },
+    {
+      "ticker": "وبصادر",
+      "name_fa": "بانک صادرات ایران",
+      "name_en": "Bank Saderat Iran",
+      "ins_code": "52202641098597777",
+      "sector": "بانکها و موسسات اعتباری",
+      "last_price": 6631.0,
+      "prev_close": 6578,
+      "daily_volume": 15921177,
+      "daily_value": 105573324687.0
+    },
+    {
+      "ticker": "شپنا",
+      "name_fa": "پالایش نفت اصفهان",
+      "name_en": "Esfahan Oil Refining",
+      "ins_code": "7745894403636165",
+      "sector": "فرآورده های نفتی",
+      "last_price": 7364.0,
+      "prev_close": 7305,
+      "daily_volume": 17838488,
+      "daily_value": 131362625632.0
+    },
+    {
+      "ticker": "شبندر",
+      "name_fa": "پالایش نفت بندرعباس",
+      "name_en": "Bandar Abbas Oil Refining",
+      "ins_code": "35700344742885862",
+      "sector": "فرآورده های نفتی",
+      "last_price": 8097.0,
+      "prev_close": 8032,
+      "daily_volume": 19755799,
+      "daily_value": 159962704503.0
+    },
+    {
+      "ticker": "شتران",
+      "name_fa": "پالایش نفت تهران",
+      "name_en": "Tehran Oil Refining",
+      "ins_code": "16130633223251073",
+      "sector": "فرآورده های نفتی",
+      "last_price": 8830.0,
+      "prev_close": 8759,
+      "daily_volume": 21673110,
+      "daily_value": 191373561300.0
+    },
+    {
+      "ticker": "فخوز",
+      "name_fa": "فولاد خوزستان",
+      "name_en": "Khuzestan Steel",
+      "ins_code": "22560050433388046",
+      "sector": "فلزات اساسی",
+      "last_price": 9563.0,
+      "prev_close": 9486,
+      "daily_volume": 23590421,
+      "daily_value": 225595196023.0
+    },
+    {
+      "ticker": "ذوب",
+      "name_fa": "ذوب آهن اصفهان",
+      "name_en": "Esfahan Steel",
+      "ins_code": "9211775239375291",
+      "sector": "فلزات اساسی",
+      "last_price": 10296.0,
+      "prev_close": 10214,
+      "daily_volume": 25507732,
+      "daily_value": 262627608672.0
+    },
+    {
+      "ticker": "کگل",
+      "name_fa": "معدنی و صنعتی گل گهر",
+      "name_en": "Golgohar Mining & Ind.",
+      "ins_code": "35366681030756042",
+      "sector": "استخراج کانه های فلزی",
+      "last_price": 11029.0,
+      "prev_close": 10941,
+      "daily_volume": 27425043,
+      "daily_value": 302470799247.0
+    },
+    {
+      "ticker": "کچاد",
+      "name_fa": "معدنی و صنعتی چادرملو",
+      "name_en": "Chadormalu Mining & Ind.",
+      "ins_code": "18063426072632856",
+      "sector": "استخراج کانه های فلزی",
+      "last_price": 11762.0,
+      "prev_close": 11668,
+      "daily_volume": 29342354,
+      "daily_value": 345124767748.0
+    },
+    {
+      "ticker": "تاپیکو",
+      "name_fa": "سرمایه گذاری نفت و گاز و پتروشیمی تامین",
+      "name_en": "Tamin Petroleum & Petrochem",
+      "ins_code": "28320293733348826",
+      "sector": "محصولات شیمیایی",
+      "last_price": 12495.0,
+      "prev_close": 12395,
+      "daily_volume": 31259665,
+      "daily_value": 390589514175.0
+    },
+    {
+      "ticker": "پارسان",
+      "name_fa": "نفت و گاز پارسیان",
+      "name_en": "Parsian Oil & Gas",
+      "ins_code": "55254206302462116",
+      "sector": "محصولات شیمیایی",
+      "last_price": 13228.0,
+      "prev_close": 13122,
+      "daily_volume": 33176976,
+      "daily_value": 438865038528.0
+    },
+    {
+      "ticker": "وغدیر",
+      "name_fa": "سرمایه گذاری غدیر",
+      "name_en": "Ghadir Investment",
+      "ins_code": "22811176775480091",
+      "sector": "شرکتهای چند رشته ای صنعتی",
+      "last_price": 13961.0,
+      "prev_close": 13849,
+      "daily_volume": 35094287,
+      "daily_value": 489951340807.0
+    },
+    {
+      "ticker": "فارس",
+      "name_fa": "صنایع پتروشیمی خلیج فارس",
+      "name_en": "Persian Gulf Petrochemical",
+      "ins_code": "19040514831923530",
+      "sector": "محصولات شیمیایی",
+      "last_price": 14694.0,
+      "prev_close": 14576,
+      "daily_volume": 37011598,
+      "daily_value": 543848421012.0
+    },
+    {
+      "ticker": "نوری",
+      "name_fa": "پتروشیمی نوری",
+      "name_en": "Nouri Petrochemical",
+      "ins_code": "37645017464312302",
+      "sector": "محصولات شیمیایی",
+      "last_price": 15427.0,
+      "prev_close": 15304,
+      "daily_volume": 38928909,
+      "daily_value": 600556279143.0
+    },
+    {
+      "ticker": "زاگرس",
+      "name_fa": "پتروشیمی زاگرس",
+      "name_en": "Zagros Petrochemical",
+      "ins_code": "5798407779416661",
+      "sector": "محصولات شیمیایی",
+      "last_price": 1660.0,
+      "prev_close": 1647,
+      "daily_volume": 40846220,
+      "daily_value": 67804725200.0
+    },
+    {
+      "ticker": "اخابر",
+      "name_fa": "مخابرات ایران",
+      "name_en": "Telecommunication Co. of Iran",
+      "ins_code": "48753732042176709",
+      "sector": "مخابرات",
+      "last_price": 2393.0,
+      "prev_close": 2374,
+      "daily_volume": 42763531,
+      "daily_value": 102333129683.0
+    },
+    {
+      "ticker": "همراه",
+      "name_fa": "ارتباطات سیار ایران",
+      "name_en": "Mobile Telecom Co. of Iran",
+      "ins_code": "55275356452692544",
+      "sector": "مخابرات",
+      "last_price": 3126.0,
+      "prev_close": 3101,
+      "daily_volume": 44680842,
+      "daily_value": 139672312092.0
+    },
+    {
+      "ticker": "تاصیکو",
+      "name_fa": "سرمایه گذاری صدر تامین",
+      "name_en": "Sadr Tamin Investment",
+      "ins_code": "17914401175772326",
+      "sector": "استخراج کانه های فلزی",
+      "last_price": 3859.0,
+      "prev_close": 3828,
+      "daily_volume": 46598153,
+      "daily_value": 179822272427.0
+    },
+    {
+      "ticker": "حکشتی",
+      "name_fa": "کشتیرانی جمهوری اسلامی ایران",
+      "name_en": "IRISL Group",
+      "ins_code": "63917421733088077",
+      "sector": "حمل و نقل، انبارداری و ارتباطات",
+      "last_price": 4592.0,
+      "prev_close": 4555,
+      "daily_volume": 48515464,
+      "daily_value": 222783010688.0
+    }
+  ],
+  "contracts": [
+    {
+      "ins_code": "91010010010",
+      "symbol": "ضفول1001",
+      "title_fa": "اختیارخ فولاد-4200-1403/12/22",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "CALL",
+      "strike_price": 4200.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 703,
+      "close_price": 690,
+      "prev_close": 679,
+      "bid_price": 701.0,
+      "ask_price": 705.0,
+      "open_interest": 2463,
+      "daily_volume": 2230,
+      "daily_value": 1539250000,
+      "daily_trades": 61,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010020011",
+      "symbol": "طفول1002",
+      "title_fa": "اختیارف فولاد-4200-1403/12/22",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "PUT",
+      "strike_price": 4200.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 7,
+      "close_price": 6,
+      "prev_close": 6,
+      "bid_price": 5.0,
+      "ask_price": 9.0,
+      "open_interest": 13007,
+      "daily_volume": 1885,
+      "daily_value": 10890000.0,
+      "daily_trades": 51,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010030012",
+      "symbol": "ضفول1003",
+      "title_fa": "اختیارخ فولاد-4500-1403/12/22",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "CALL",
+      "strike_price": 4500.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 422,
+      "close_price": 409,
+      "prev_close": 396,
+      "bid_price": 420.0,
+      "ask_price": 424.0,
+      "open_interest": 2173,
+      "daily_volume": 2130,
+      "daily_value": 875350000,
+      "daily_trades": 56,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010040013",
+      "symbol": "طفول1004",
+      "title_fa": "اختیارف فولاد-4500-1403/12/22",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "PUT",
+      "strike_price": 4500.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 18,
+      "close_price": 15,
+      "prev_close": 22,
+      "bid_price": 16.0,
+      "ask_price": 20.0,
+      "open_interest": 10406,
+      "daily_volume": 1770,
+      "daily_value": 25825000,
+      "daily_trades": 63,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010050014",
+      "symbol": "ضفول1005",
+      "title_fa": "اختیارخ فولاد-4800-1403/12/22",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "CALL",
+      "strike_price": 4800.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 194,
+      "close_price": 184,
+      "prev_close": 179,
+      "bid_price": 192.0,
+      "ask_price": 196.0,
+      "open_interest": 11631,
+      "daily_volume": 2355,
+      "daily_value": 431680000,
+      "daily_trades": 61,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010060015",
+      "symbol": "طفول1006",
+      "title_fa": "اختیارف فولاد-4800-1403/12/22",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "PUT",
+      "strike_price": 4800.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 78,
+      "close_price": 85,
+      "prev_close": 92,
+      "bid_price": 76.0,
+      "ask_price": 80.0,
+      "open_interest": 11631,
+      "daily_volume": 1845,
+      "daily_value": 157065000,
+      "daily_trades": 57,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010070016",
+      "symbol": "ضفول1007",
+      "title_fa": "اختیارخ فولاد-5100-1403/12/22",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "CALL",
+      "strike_price": 5100.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 64,
+      "close_price": 56,
+      "prev_close": 56,
+      "bid_price": 62.0,
+      "ask_price": 66.0,
+      "open_interest": 12829,
+      "daily_volume": 1205,
+      "daily_value": 67330000,
+      "daily_trades": 44,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010080017",
+      "symbol": "طفول1008",
+      "title_fa": "اختیارف فولاد-5100-1403/12/22",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "PUT",
+      "strike_price": 5100.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 242,
+      "close_price": 255,
+      "prev_close": 258,
+      "bid_price": 240.0,
+      "ask_price": 244.0,
+      "open_interest": 2703,
+      "daily_volume": 1960,
+      "daily_value": 500435000,
+      "daily_trades": 63,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010090018",
+      "symbol": "ضفول1009",
+      "title_fa": "اختیارخ فولاد-5500-1403/12/22",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "CALL",
+      "strike_price": 5500.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 9,
+      "close_price": 7,
+      "prev_close": 10,
+      "bid_price": 7.0,
+      "ask_price": 11.0,
+      "open_interest": 16281,
+      "daily_volume": 1630,
+      "daily_value": 10840000.0,
+      "daily_trades": 46,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010100019",
+      "symbol": "طفول1010",
+      "title_fa": "اختیارف فولاد-5500-1403/12/22",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "PUT",
+      "strike_price": 5500.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 585,
+      "close_price": 598,
+      "prev_close": 615,
+      "bid_price": 583.0,
+      "ask_price": 587.0,
+      "open_interest": 8306,
+      "daily_volume": 2295,
+      "daily_value": 1369455000,
+      "daily_trades": 56,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010110020",
+      "symbol": "ضفول011",
+      "title_fa": "اختیارخ فولاد-4800-1403/10/26",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "CALL",
+      "strike_price": 4800.0,
+      "maturity_jalali": "1403/10/26",
+      "maturity_date": "2025-01-15",
+      "contract_size": 1000,
+      "is_active": false,
+      "last_price": 10,
+      "close_price": 11,
+      "prev_close": 10,
+      "bid_price": 8.0,
+      "ask_price": 12.0,
+      "open_interest": 2634,
+      "daily_volume": 1395,
+      "daily_value": 14845000.0,
+      "daily_trades": 47,
+      "last_trade_date": "20250216"
+    },
+    {
+      "ins_code": "91010120021",
+      "symbol": "طفول012",
+      "title_fa": "اختیارف فولاد-4800-1403/10/26",
+      "underlying_ticker": "فولاد",
+      "underlying_ins_code": "46348559193224090",
+      "option_type": "PUT",
+      "strike_price": 4800.0,
+      "maturity_jalali": "1403/10/26",
+      "maturity_date": "2025-01-15",
+      "contract_size": 1000,
+      "is_active": false,
+      "last_price": 60,
+      "close_price": 57,
+      "prev_close": 52,
+      "bid_price": 58.0,
+      "ask_price": 62.0,
+      "open_interest": 5777,
+      "daily_volume": 2150,
+      "daily_value": 120590000,
+      "daily_trades": 66,
+      "last_trade_date": "20250216"
+    },
+    {
+      "ins_code": "91010130022",
+      "symbol": "ضخودر1013",
+      "title_fa": "اختیارخ خودرو-2800-1403/12/22",
+      "underlying_ticker": "خودرو",
+      "underlying_ins_code": "65883838195688438",
+      "option_type": "CALL",
+      "strike_price": 2800.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 371,
+      "close_price": 357,
+      "prev_close": 343,
+      "bid_price": 369.0,
+      "ask_price": 373.0,
+      "open_interest": 17115,
+      "daily_volume": 1460,
+      "daily_value": 519040000,
+      "daily_trades": 48,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010140023",
+      "symbol": "طخودر1014",
+      "title_fa": "اختیارف خودرو-2800-1403/12/22",
+      "underlying_ticker": "خودرو",
+      "underlying_ins_code": "65883838195688438",
+      "option_type": "PUT",
+      "strike_price": 2800.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 6,
+      "close_price": 8,
+      "prev_close": 11,
+      "bid_price": 4.0,
+      "ask_price": 8.0,
+      "open_interest": 9146,
+      "daily_volume": 1465,
+      "daily_value": 11480000.0,
+      "daily_trades": 51,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010150024",
+      "symbol": "ضخودر1015",
+      "title_fa": "اختیارخ خودرو-3100-1403/12/22",
+      "underlying_ticker": "خودرو",
+      "underlying_ins_code": "65883838195688438",
+      "option_type": "CALL",
+      "strike_price": 3100.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 139,
+      "close_price": 129,
+      "prev_close": 117,
+      "bid_price": 137.0,
+      "ask_price": 141.0,
+      "open_interest": 16408,
+      "daily_volume": 1505,
+      "daily_value": 196885000,
+      "daily_trades": 48,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010160025",
+      "symbol": "طخودر1016",
+      "title_fa": "اختیارف خودرو-3100-1403/12/22",
+      "underlying_ticker": "خودرو",
+      "underlying_ins_code": "65883838195688438",
+      "option_type": "PUT",
+      "strike_price": 3100.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 74,
+      "close_price": 77,
+      "prev_close": 80,
+      "bid_price": 72.0,
+      "ask_price": 76.0,
+      "open_interest": 10504,
+      "daily_volume": 1890,
+      "daily_value": 142015000,
+      "daily_trades": 49,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010170026",
+      "symbol": "ضخودر1017",
+      "title_fa": "اختیارخ خودرو-3400-1403/12/22",
+      "underlying_ticker": "خودرو",
+      "underlying_ins_code": "65883838195688438",
+      "option_type": "CALL",
+      "strike_price": 3400.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 28,
+      "close_price": 26,
+      "prev_close": 28,
+      "bid_price": 26.0,
+      "ask_price": 30.0,
+      "open_interest": 17815,
+      "daily_volume": 1330,
+      "daily_value": 34140000,
+      "daily_trades": 51,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010180027",
+      "symbol": "طخودر1018",
+      "title_fa": "اختیارف خودرو-3400-1403/12/22",
+      "underlying_ticker": "خودرو",
+      "underlying_ins_code": "65883838195688438",
+      "option_type": "PUT",
+      "strike_price": 3400.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 257,
+      "close_price": 268,
+      "prev_close": 285,
+      "bid_price": 255.0,
+      "ask_price": 259.0,
+      "open_interest": 12661,
+      "daily_volume": 1795,
+      "daily_value": 480860000,
+      "daily_trades": 57,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010190028",
+      "symbol": "ضخودر1019",
+      "title_fa": "اختیارخ خودرو-3700-1403/12/22",
+      "underlying_ticker": "خودرو",
+      "underlying_ins_code": "65883838195688438",
+      "option_type": "CALL",
+      "strike_price": 3700.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 5.0,
+      "close_price": 6,
+      "prev_close": 5.0,
+      "bid_price": 3.0,
+      "ask_price": 7.0,
+      "open_interest": 10865,
+      "daily_volume": 1365,
+      "daily_value": 7570000.0,
+      "daily_trades": 52,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010200029",
+      "symbol": "طخودر1020",
+      "title_fa": "اختیارف خودرو-3700-1403/12/22",
+      "underlying_ticker": "خودرو",
+      "underlying_ins_code": "65883838195688438",
+      "option_type": "PUT",
+      "strike_price": 3700.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 524,
+      "close_price": 541,
+      "prev_close": 562,
+      "bid_price": 522.0,
+      "ask_price": 526.0,
+      "open_interest": 17129,
+      "daily_volume": 1585,
+      "daily_value": 857020000,
+      "daily_trades": 44,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010210030",
+      "symbol": "ضخودر021",
+      "title_fa": "اختیارخ خودرو-3400-1403/10/26",
+      "underlying_ticker": "خودرو",
+      "underlying_ins_code": "65883838195688438",
+      "option_type": "CALL",
+      "strike_price": 3400.0,
+      "maturity_jalali": "1403/10/26",
+      "maturity_date": "2025-01-15",
+      "contract_size": 1000,
+      "is_active": false,
+      "last_price": 5.0,
+      "close_price": 6,
+      "prev_close": 5.0,
+      "bid_price": 3.0,
+      "ask_price": 7.0,
+      "open_interest": 16472,
+      "daily_volume": 1660,
+      "daily_value": 10400000.0,
+      "daily_trades": 52,
+      "last_trade_date": "20250216"
+    },
+    {
+      "ins_code": "91010220031",
+      "symbol": "طخودر022",
+      "title_fa": "اختیارف خودرو-3400-1403/10/26",
+      "underlying_ticker": "خودرو",
+      "underlying_ins_code": "65883838195688438",
+      "option_type": "PUT",
+      "strike_price": 3400.0,
+      "maturity_jalali": "1403/10/26",
+      "maturity_date": "2025-01-15",
+      "contract_size": 1000,
+      "is_active": false,
+      "last_price": 308,
+      "close_price": 315,
+      "prev_close": 324,
+      "bid_price": 306.0,
+      "ask_price": 310.0,
+      "open_interest": 13919,
+      "daily_volume": 2350,
+      "daily_value": 741205000,
+      "daily_trades": 57,
+      "last_trade_date": "20250216"
+    },
+    {
+      "ins_code": "91010230032",
+      "symbol": "ضشستا1023",
+      "title_fa": "اختیارخ شستا-1450-1403/12/22",
+      "underlying_ticker": "شستا",
+      "underlying_ins_code": "2400322364771558",
+      "option_type": "CALL",
+      "strike_price": 1450.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 210,
+      "close_price": 202,
+      "prev_close": 192,
+      "bid_price": 208.0,
+      "ask_price": 212.0,
+      "open_interest": 14634,
+      "daily_volume": 1740,
+      "daily_value": 352520000,
+      "daily_trades": 57,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010240033",
+      "symbol": "طشستا1024",
+      "title_fa": "اختیارف شستا-1450-1403/12/22",
+      "underlying_ticker": "شستا",
+      "underlying_ins_code": "2400322364771558",
+      "option_type": "PUT",
+      "strike_price": 1450.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 7,
+      "close_price": 6,
+      "prev_close": 9,
+      "bid_price": 5.0,
+      "ask_price": 9.0,
+      "open_interest": 2844,
+      "daily_volume": 1720,
+      "daily_value": 10360000.0,
+      "daily_trades": 47,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010250034",
+      "symbol": "ضشستا1025",
+      "title_fa": "اختیارخ شستا-1650-1403/12/22",
+      "underlying_ticker": "شستا",
+      "underlying_ins_code": "2400322364771558",
+      "option_type": "CALL",
+      "strike_price": 1650.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 53,
+      "close_price": 47,
+      "prev_close": 47,
+      "bid_price": 51.0,
+      "ask_price": 55.0,
+      "open_interest": 6089,
+      "daily_volume": 1860,
+      "daily_value": 87315000,
+      "daily_trades": 54,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010260035",
+      "symbol": "طشستا1026",
+      "title_fa": "اختیارف شستا-1650-1403/12/22",
+      "underlying_ticker": "شستا",
+      "underlying_ins_code": "2400322364771558",
+      "option_type": "PUT",
+      "strike_price": 1650.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 37,
+      "close_price": 46,
+      "prev_close": 54,
+      "bid_price": 35.0,
+      "ask_price": 39.0,
+      "open_interest": 12632,
+      "daily_volume": 1650,
+      "daily_value": 76475000,
+      "daily_trades": 47,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010270036",
+      "symbol": "ضشستا1027",
+      "title_fa": "اختیارخ شستا-1850-1403/12/22",
+      "underlying_ticker": "شستا",
+      "underlying_ins_code": "2400322364771558",
+      "option_type": "CALL",
+      "strike_price": 1850.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 6,
+      "close_price": 6,
+      "prev_close": 9,
+      "bid_price": 4.0,
+      "ask_price": 8.0,
+      "open_interest": 11602,
+      "daily_volume": 1600,
+      "daily_value": 10015000.0,
+      "daily_trades": 54,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010280037",
+      "symbol": "طشستا1028",
+      "title_fa": "اختیارف شستا-1850-1403/12/22",
+      "underlying_ticker": "شستا",
+      "underlying_ins_code": "2400322364771558",
+      "option_type": "PUT",
+      "strike_price": 1850.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 190,
+      "close_price": 197,
+      "prev_close": 204,
+      "bid_price": 188.0,
+      "ask_price": 192.0,
+      "open_interest": 11527,
+      "daily_volume": 1375,
+      "daily_value": 269175000,
+      "daily_trades": 55,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010290038",
+      "symbol": "ضشستا029",
+      "title_fa": "اختیارخ شستا-1650-1403/10/26",
+      "underlying_ticker": "شستا",
+      "underlying_ins_code": "2400322364771558",
+      "option_type": "CALL",
+      "strike_price": 1650.0,
+      "maturity_jalali": "1403/10/26",
+      "maturity_date": "2025-01-15",
+      "contract_size": 1000,
+      "is_active": false,
+      "last_price": 5.0,
+      "close_price": 6,
+      "prev_close": 5.0,
+      "bid_price": 3.0,
+      "ask_price": 7.0,
+      "open_interest": 10189,
+      "daily_volume": 1410,
+      "daily_value": 8390000.0,
+      "daily_trades": 54,
+      "last_trade_date": "20250216"
+    },
+    {
+      "ins_code": "91010300039",
+      "symbol": "طشستا030",
+      "title_fa": "اختیارف شستا-1650-1403/10/26",
+      "underlying_ticker": "شستا",
+      "underlying_ins_code": "2400322364771558",
+      "option_type": "PUT",
+      "strike_price": 1650.0,
+      "maturity_jalali": "1403/10/26",
+      "maturity_date": "2025-01-15",
+      "contract_size": 1000,
+      "is_active": false,
+      "last_price": 35,
+      "close_price": 39,
+      "prev_close": 52,
+      "bid_price": 33.0,
+      "ask_price": 37.0,
+      "open_interest": 10075,
+      "daily_volume": 1760,
+      "daily_value": 67885000,
+      "daily_trades": 65,
+      "last_trade_date": "20250216"
+    },
+    {
+      "ins_code": "91010310040",
+      "symbol": "ضفملی1031",
+      "title_fa": "اختیارخ فملی-7000-1403/12/22",
+      "underlying_ticker": "فملی",
+      "underlying_ins_code": "35425587644337450",
+      "option_type": "CALL",
+      "strike_price": 7000.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 562,
+      "close_price": 553,
+      "prev_close": 545,
+      "bid_price": 560.0,
+      "ask_price": 564.0,
+      "open_interest": 8146,
+      "daily_volume": 1960,
+      "daily_value": 1082435000,
+      "daily_trades": 54,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010320041",
+      "symbol": "طفملی1032",
+      "title_fa": "اختیارف فملی-7000-1403/12/22",
+      "underlying_ticker": "فملی",
+      "underlying_ins_code": "35425587644337450",
+      "option_type": "PUT",
+      "strike_price": 7000.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 25,
+      "close_price": 27,
+      "prev_close": 28,
+      "bid_price": 23.0,
+      "ask_price": 27.0,
+      "open_interest": 8189,
+      "daily_volume": 2045,
+      "daily_value": 55360000,
+      "daily_trades": 60,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010330042",
+      "symbol": "ضفملی1033",
+      "title_fa": "اختیارخ فملی-7500-1403/12/22",
+      "underlying_ticker": "فملی",
+      "underlying_ins_code": "35425587644337450",
+      "option_type": "CALL",
+      "strike_price": 7500.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 201,
+      "close_price": 199,
+      "prev_close": 200,
+      "bid_price": 199.0,
+      "ask_price": 203.0,
+      "open_interest": 9702,
+      "daily_volume": 2005,
+      "daily_value": 400000000,
+      "daily_trades": 56,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010340043",
+      "symbol": "طفملی1034",
+      "title_fa": "اختیارف فملی-7500-1403/12/22",
+      "underlying_ticker": "فملی",
+      "underlying_ins_code": "35425587644337450",
+      "option_type": "PUT",
+      "strike_price": 7500.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 163,
+      "close_price": 169,
+      "prev_close": 173,
+      "bid_price": 161.0,
+      "ask_price": 165.0,
+      "open_interest": 7857,
+      "daily_volume": 1700,
+      "daily_value": 288765000,
+      "daily_trades": 55,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010350044",
+      "symbol": "ضفملی035",
+      "title_fa": "اختیارخ فملی-7500-1403/10/26",
+      "underlying_ticker": "فملی",
+      "underlying_ins_code": "35425587644337450",
+      "option_type": "CALL",
+      "strike_price": 7500.0,
+      "maturity_jalali": "1403/10/26",
+      "maturity_date": "2025-01-15",
+      "contract_size": 1000,
+      "is_active": false,
+      "last_price": 6,
+      "close_price": 6,
+      "prev_close": 9,
+      "bid_price": 4.0,
+      "ask_price": 8.0,
+      "open_interest": 14919,
+      "daily_volume": 1680,
+      "daily_value": 10055000.0,
+      "daily_trades": 52,
+      "last_trade_date": "20250216"
+    },
+    {
+      "ins_code": "91010360045",
+      "symbol": "طفملی036",
+      "title_fa": "اختیارف فملی-7500-1403/10/26",
+      "underlying_ticker": "فملی",
+      "underlying_ins_code": "35425587644337450",
+      "option_type": "PUT",
+      "strike_price": 7500.0,
+      "maturity_jalali": "1403/10/26",
+      "maturity_date": "2025-01-15",
+      "contract_size": 1000,
+      "is_active": false,
+      "last_price": 130,
+      "close_price": 145,
+      "prev_close": 160,
+      "bid_price": 128.0,
+      "ask_price": 132.0,
+      "open_interest": 9808,
+      "daily_volume": 1625,
+      "daily_value": 236380000,
+      "daily_trades": 55,
+      "last_trade_date": "20250216"
+    },
+    {
+      "ins_code": "91010370046",
+      "symbol": "ضوبمل1037",
+      "title_fa": "اختیارخ وبملت-2200-1403/12/22",
+      "underlying_ticker": "وبملت",
+      "underlying_ins_code": "778253364357513",
+      "option_type": "CALL",
+      "strike_price": 2200.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 212,
+      "close_price": 214,
+      "prev_close": 217,
+      "bid_price": 210.0,
+      "ask_price": 214.0,
+      "open_interest": 15371,
+      "daily_volume": 2060,
+      "daily_value": 441025000,
+      "daily_trades": 53,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010380047",
+      "symbol": "طوبمل1038",
+      "title_fa": "اختیارف وبملت-2200-1403/12/22",
+      "underlying_ticker": "وبملت",
+      "underlying_ins_code": "778253364357513",
+      "option_type": "PUT",
+      "strike_price": 2200.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 9,
+      "close_price": 9,
+      "prev_close": 9,
+      "bid_price": 7.0,
+      "ask_price": 11.0,
+      "open_interest": 7643,
+      "daily_volume": 1600,
+      "daily_value": 15165000.0,
+      "daily_trades": 54,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010390048",
+      "symbol": "ضوبمل1039",
+      "title_fa": "اختیارخ وبملت-2400-1403/12/22",
+      "underlying_ticker": "وبملت",
+      "underlying_ins_code": "778253364357513",
+      "option_type": "CALL",
+      "strike_price": 2400.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 77,
+      "close_price": 75,
+      "prev_close": 79,
+      "bid_price": 75.0,
+      "ask_price": 79.0,
+      "open_interest": 6268,
+      "daily_volume": 1785,
+      "daily_value": 133135000,
+      "daily_trades": 55,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010400049",
+      "symbol": "طوبمل1040",
+      "title_fa": "اختیارف وبملت-2400-1403/12/22",
+      "underlying_ticker": "وبملت",
+      "underlying_ins_code": "778253364357513",
+      "option_type": "PUT",
+      "strike_price": 2400.0,
+      "maturity_jalali": "1403/12/22",
+      "maturity_date": "2025-03-12",
+      "contract_size": 1000,
+      "is_active": true,
+      "last_price": 68,
+      "close_price": 66,
+      "prev_close": 64,
+      "bid_price": 66.0,
+      "ask_price": 70.0,
+      "open_interest": 2824,
+      "daily_volume": 2045,
+      "daily_value": 136720000,
+      "daily_trades": 53,
+      "last_trade_date": "20250219"
+    },
+    {
+      "ins_code": "91010410050",
+      "symbol": "ضوبمل041",
+      "title_fa": "اختیارخ وبملت-2400-1403/10/26",
+      "underlying_ticker": "وبملت",
+      "underlying_ins_code": "778253364357513",
+      "option_type": "CALL",
+      "strike_price": 2400.0,
+      "maturity_jalali": "1403/10/26",
+      "maturity_date": "2025-01-15",
+      "contract_size": 1000,
+      "is_active": false,
+      "last_price": 5.0,
+      "close_price": 6,
+      "prev_close": 5.0,
+      "bid_price": 3.0,
+      "ask_price": 7.0,
+      "open_interest": 18356,
+      "daily_volume": 2055,
+      "daily_value": 11160000.0,
+      "daily_trades": 60,
+      "last_trade_date": "20250216"
+    },
+    {
+      "ins_code": "91010420051",
+      "symbol": "طوبمل042",
+      "title_fa": "اختیارف وبملت-2400-1403/10/26",
+      "underlying_ticker": "وبملت",
+      "underlying_ins_code": "778253364357513",
+      "option_type": "PUT",
+      "strike_price": 2400.0,
+      "maturity_jalali": "1403/10/26",
+      "maturity_date": "2025-01-15",
+      "contract_size": 1000,
+      "is_active": false,
+      "last_price": 53,
+      "close_price": 51,
+      "prev_close": 45,
+      "bid_price": 51.0,
+      "ask_price": 55.0,
+      "open_interest": 4080,
+      "daily_volume": 2055,
+      "daily_value": 104585000,
+      "daily_trades": 57,
+      "last_trade_date": "20250216"
+    }
+  ],
+  "quality_expectations": [
+    {
+      "ins_code": "91010010010",
+      "symbol": "ضفول1001",
+      "trade_date": "20250215",
+      "expected_trades": 63,
+      "raw_ticks": 62
+    },
+    {
+      "ins_code": "91010010010",
+      "symbol": "ضفول1001",
+      "trade_date": "20250216",
+      "expected_trades": 64,
+      "raw_ticks": 64
+    },
+    {
+      "ins_code": "91010010010",
+      "symbol": "ضفول1001",
+      "trade_date": "20250217",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010010010",
+      "symbol": "ضفول1001",
+      "trade_date": "20250218",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010010010",
+      "symbol": "ضفول1001",
+      "trade_date": "20250219",
+      "expected_trades": 61,
+      "raw_ticks": 61
+    },
+    {
+      "ins_code": "91010020011",
+      "symbol": "طفول1002",
+      "trade_date": "20250215",
+      "expected_trades": 58,
+      "raw_ticks": 58
+    },
+    {
+      "ins_code": "91010020011",
+      "symbol": "طفول1002",
+      "trade_date": "20250216",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010020011",
+      "symbol": "طفول1002",
+      "trade_date": "20250217",
+      "expected_trades": 58,
+      "raw_ticks": 58
+    },
+    {
+      "ins_code": "91010020011",
+      "symbol": "طفول1002",
+      "trade_date": "20250218",
+      "expected_trades": 59,
+      "raw_ticks": 59
+    },
+    {
+      "ins_code": "91010020011",
+      "symbol": "طفول1002",
+      "trade_date": "20250219",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010030012",
+      "symbol": "ضفول1003",
+      "trade_date": "20250215",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010030012",
+      "symbol": "ضفول1003",
+      "trade_date": "20250216",
+      "expected_trades": 61,
+      "raw_ticks": 61
+    },
+    {
+      "ins_code": "91010030012",
+      "symbol": "ضفول1003",
+      "trade_date": "20250217",
+      "expected_trades": 45,
+      "raw_ticks": 45
+    },
+    {
+      "ins_code": "91010030012",
+      "symbol": "ضفول1003",
+      "trade_date": "20250218",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010030012",
+      "symbol": "ضفول1003",
+      "trade_date": "20250219",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010040013",
+      "symbol": "طفول1004",
+      "trade_date": "20250215",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010040013",
+      "symbol": "طفول1004",
+      "trade_date": "20250216",
+      "expected_trades": 49,
+      "raw_ticks": 49
+    },
+    {
+      "ins_code": "91010040013",
+      "symbol": "طفول1004",
+      "trade_date": "20250217",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010040013",
+      "symbol": "طفول1004",
+      "trade_date": "20250218",
+      "expected_trades": 50,
+      "raw_ticks": 50
+    },
+    {
+      "ins_code": "91010040013",
+      "symbol": "طفول1004",
+      "trade_date": "20250219",
+      "expected_trades": 63,
+      "raw_ticks": 63
+    },
+    {
+      "ins_code": "91010050014",
+      "symbol": "ضفول1005",
+      "trade_date": "20250215",
+      "expected_trades": 50,
+      "raw_ticks": 50
+    },
+    {
+      "ins_code": "91010050014",
+      "symbol": "ضفول1005",
+      "trade_date": "20250216",
+      "expected_trades": 53,
+      "raw_ticks": 53
+    },
+    {
+      "ins_code": "91010050014",
+      "symbol": "ضفول1005",
+      "trade_date": "20250217",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010050014",
+      "symbol": "ضفول1005",
+      "trade_date": "20250218",
+      "expected_trades": 58,
+      "raw_ticks": 58
+    },
+    {
+      "ins_code": "91010050014",
+      "symbol": "ضفول1005",
+      "trade_date": "20250219",
+      "expected_trades": 61,
+      "raw_ticks": 61
+    },
+    {
+      "ins_code": "91010060015",
+      "symbol": "طفول1006",
+      "trade_date": "20250215",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010060015",
+      "symbol": "طفول1006",
+      "trade_date": "20250216",
+      "expected_trades": 47,
+      "raw_ticks": 47
+    },
+    {
+      "ins_code": "91010060015",
+      "symbol": "طفول1006",
+      "trade_date": "20250217",
+      "expected_trades": 47,
+      "raw_ticks": 47
+    },
+    {
+      "ins_code": "91010060015",
+      "symbol": "طفول1006",
+      "trade_date": "20250218",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010060015",
+      "symbol": "طفول1006",
+      "trade_date": "20250219",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010070016",
+      "symbol": "ضفول1007",
+      "trade_date": "20250215",
+      "expected_trades": 49,
+      "raw_ticks": 49
+    },
+    {
+      "ins_code": "91010070016",
+      "symbol": "ضفول1007",
+      "trade_date": "20250216",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010070016",
+      "symbol": "ضفول1007",
+      "trade_date": "20250217",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010070016",
+      "symbol": "ضفول1007",
+      "trade_date": "20250218",
+      "expected_trades": 61,
+      "raw_ticks": 61
+    },
+    {
+      "ins_code": "91010070016",
+      "symbol": "ضفول1007",
+      "trade_date": "20250219",
+      "expected_trades": 44,
+      "raw_ticks": 44
+    },
+    {
+      "ins_code": "91010080017",
+      "symbol": "طفول1008",
+      "trade_date": "20250215",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010080017",
+      "symbol": "طفول1008",
+      "trade_date": "20250216",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010080017",
+      "symbol": "طفول1008",
+      "trade_date": "20250217",
+      "expected_trades": 46,
+      "raw_ticks": 46
+    },
+    {
+      "ins_code": "91010080017",
+      "symbol": "طفول1008",
+      "trade_date": "20250218",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010080017",
+      "symbol": "طفول1008",
+      "trade_date": "20250219",
+      "expected_trades": 63,
+      "raw_ticks": 63
+    },
+    {
+      "ins_code": "91010090018",
+      "symbol": "ضفول1009",
+      "trade_date": "20250215",
+      "expected_trades": 49,
+      "raw_ticks": 49
+    },
+    {
+      "ins_code": "91010090018",
+      "symbol": "ضفول1009",
+      "trade_date": "20250216",
+      "expected_trades": 50,
+      "raw_ticks": 50
+    },
+    {
+      "ins_code": "91010090018",
+      "symbol": "ضفول1009",
+      "trade_date": "20250217",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010090018",
+      "symbol": "ضفول1009",
+      "trade_date": "20250218",
+      "expected_trades": 46,
+      "raw_ticks": 46
+    },
+    {
+      "ins_code": "91010090018",
+      "symbol": "ضفول1009",
+      "trade_date": "20250219",
+      "expected_trades": 46,
+      "raw_ticks": 46
+    },
+    {
+      "ins_code": "91010100019",
+      "symbol": "طفول1010",
+      "trade_date": "20250215",
+      "expected_trades": 60,
+      "raw_ticks": 60
+    },
+    {
+      "ins_code": "91010100019",
+      "symbol": "طفول1010",
+      "trade_date": "20250216",
+      "expected_trades": 60,
+      "raw_ticks": 60
+    },
+    {
+      "ins_code": "91010100019",
+      "symbol": "طفول1010",
+      "trade_date": "20250217",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010100019",
+      "symbol": "طفول1010",
+      "trade_date": "20250218",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010100019",
+      "symbol": "طفول1010",
+      "trade_date": "20250219",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010110020",
+      "symbol": "ضفول011",
+      "trade_date": "20250215",
+      "expected_trades": 64,
+      "raw_ticks": 64
+    },
+    {
+      "ins_code": "91010110020",
+      "symbol": "ضفول011",
+      "trade_date": "20250216",
+      "expected_trades": 47,
+      "raw_ticks": 47
+    },
+    {
+      "ins_code": "91010120021",
+      "symbol": "طفول012",
+      "trade_date": "20250215",
+      "expected_trades": 62,
+      "raw_ticks": 62
+    },
+    {
+      "ins_code": "91010120021",
+      "symbol": "طفول012",
+      "trade_date": "20250216",
+      "expected_trades": 66,
+      "raw_ticks": 66
+    },
+    {
+      "ins_code": "91010130022",
+      "symbol": "ضخودر1013",
+      "trade_date": "20250215",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010130022",
+      "symbol": "ضخودر1013",
+      "trade_date": "20250216",
+      "expected_trades": 58,
+      "raw_ticks": 58
+    },
+    {
+      "ins_code": "91010130022",
+      "symbol": "ضخودر1013",
+      "trade_date": "20250217",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010130022",
+      "symbol": "ضخودر1013",
+      "trade_date": "20250218",
+      "expected_trades": 47,
+      "raw_ticks": 47
+    },
+    {
+      "ins_code": "91010130022",
+      "symbol": "ضخودر1013",
+      "trade_date": "20250219",
+      "expected_trades": 48,
+      "raw_ticks": 48
+    },
+    {
+      "ins_code": "91010140023",
+      "symbol": "طخودر1014",
+      "trade_date": "20250215",
+      "expected_trades": 62,
+      "raw_ticks": 62
+    },
+    {
+      "ins_code": "91010140023",
+      "symbol": "طخودر1014",
+      "trade_date": "20250216",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010140023",
+      "symbol": "طخودر1014",
+      "trade_date": "20250217",
+      "expected_trades": 48,
+      "raw_ticks": 48
+    },
+    {
+      "ins_code": "91010140023",
+      "symbol": "طخودر1014",
+      "trade_date": "20250218",
+      "expected_trades": 53,
+      "raw_ticks": 53
+    },
+    {
+      "ins_code": "91010140023",
+      "symbol": "طخودر1014",
+      "trade_date": "20250219",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010150024",
+      "symbol": "ضخودر1015",
+      "trade_date": "20250215",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010150024",
+      "symbol": "ضخودر1015",
+      "trade_date": "20250216",
+      "expected_trades": 59,
+      "raw_ticks": 59
+    },
+    {
+      "ins_code": "91010150024",
+      "symbol": "ضخودر1015",
+      "trade_date": "20250217",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010150024",
+      "symbol": "ضخودر1015",
+      "trade_date": "20250218",
+      "expected_trades": 46,
+      "raw_ticks": 46
+    },
+    {
+      "ins_code": "91010150024",
+      "symbol": "ضخودر1015",
+      "trade_date": "20250219",
+      "expected_trades": 48,
+      "raw_ticks": 48
+    },
+    {
+      "ins_code": "91010160025",
+      "symbol": "طخودر1016",
+      "trade_date": "20250215",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010160025",
+      "symbol": "طخودر1016",
+      "trade_date": "20250216",
+      "expected_trades": 53,
+      "raw_ticks": 53
+    },
+    {
+      "ins_code": "91010160025",
+      "symbol": "طخودر1016",
+      "trade_date": "20250217",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010160025",
+      "symbol": "طخودر1016",
+      "trade_date": "20250218",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010160025",
+      "symbol": "طخودر1016",
+      "trade_date": "20250219",
+      "expected_trades": 49,
+      "raw_ticks": 49
+    },
+    {
+      "ins_code": "91010170026",
+      "symbol": "ضخودر1017",
+      "trade_date": "20250215",
+      "expected_trades": 47,
+      "raw_ticks": 47
+    },
+    {
+      "ins_code": "91010170026",
+      "symbol": "ضخودر1017",
+      "trade_date": "20250216",
+      "expected_trades": 53,
+      "raw_ticks": 53
+    },
+    {
+      "ins_code": "91010170026",
+      "symbol": "ضخودر1017",
+      "trade_date": "20250217",
+      "expected_trades": 48,
+      "raw_ticks": 48
+    },
+    {
+      "ins_code": "91010170026",
+      "symbol": "ضخودر1017",
+      "trade_date": "20250218",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010170026",
+      "symbol": "ضخودر1017",
+      "trade_date": "20250219",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010180027",
+      "symbol": "طخودر1018",
+      "trade_date": "20250215",
+      "expected_trades": 53,
+      "raw_ticks": 53
+    },
+    {
+      "ins_code": "91010180027",
+      "symbol": "طخودر1018",
+      "trade_date": "20250216",
+      "expected_trades": 46,
+      "raw_ticks": 46
+    },
+    {
+      "ins_code": "91010180027",
+      "symbol": "طخودر1018",
+      "trade_date": "20250217",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010180027",
+      "symbol": "طخودر1018",
+      "trade_date": "20250218",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010180027",
+      "symbol": "طخودر1018",
+      "trade_date": "20250219",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010190028",
+      "symbol": "ضخودر1019",
+      "trade_date": "20250215",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010190028",
+      "symbol": "ضخودر1019",
+      "trade_date": "20250216",
+      "expected_trades": 45,
+      "raw_ticks": 45
+    },
+    {
+      "ins_code": "91010190028",
+      "symbol": "ضخودر1019",
+      "trade_date": "20250217",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010190028",
+      "symbol": "ضخودر1019",
+      "trade_date": "20250218",
+      "expected_trades": 60,
+      "raw_ticks": 60
+    },
+    {
+      "ins_code": "91010190028",
+      "symbol": "ضخودر1019",
+      "trade_date": "20250219",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010200029",
+      "symbol": "طخودر1020",
+      "trade_date": "20250215",
+      "expected_trades": 59,
+      "raw_ticks": 59
+    },
+    {
+      "ins_code": "91010200029",
+      "symbol": "طخودر1020",
+      "trade_date": "20250216",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010200029",
+      "symbol": "طخودر1020",
+      "trade_date": "20250217",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010200029",
+      "symbol": "طخودر1020",
+      "trade_date": "20250218",
+      "expected_trades": 49,
+      "raw_ticks": 49
+    },
+    {
+      "ins_code": "91010200029",
+      "symbol": "طخودر1020",
+      "trade_date": "20250219",
+      "expected_trades": 44,
+      "raw_ticks": 44
+    },
+    {
+      "ins_code": "91010210030",
+      "symbol": "ضخودر021",
+      "trade_date": "20250215",
+      "expected_trades": 47,
+      "raw_ticks": 47
+    },
+    {
+      "ins_code": "91010210030",
+      "symbol": "ضخودر021",
+      "trade_date": "20250216",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010220031",
+      "symbol": "طخودر022",
+      "trade_date": "20250215",
+      "expected_trades": 53,
+      "raw_ticks": 53
+    },
+    {
+      "ins_code": "91010220031",
+      "symbol": "طخودر022",
+      "trade_date": "20250216",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010230032",
+      "symbol": "ضشستا1023",
+      "trade_date": "20250215",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010230032",
+      "symbol": "ضشستا1023",
+      "trade_date": "20250216",
+      "expected_trades": 50,
+      "raw_ticks": 50
+    },
+    {
+      "ins_code": "91010230032",
+      "symbol": "ضشستا1023",
+      "trade_date": "20250217",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010230032",
+      "symbol": "ضشستا1023",
+      "trade_date": "20250218",
+      "expected_trades": 46,
+      "raw_ticks": 46
+    },
+    {
+      "ins_code": "91010230032",
+      "symbol": "ضشستا1023",
+      "trade_date": "20250219",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010240033",
+      "symbol": "طشستا1024",
+      "trade_date": "20250215",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010240033",
+      "symbol": "طشستا1024",
+      "trade_date": "20250216",
+      "expected_trades": 45,
+      "raw_ticks": 45
+    },
+    {
+      "ins_code": "91010240033",
+      "symbol": "طشستا1024",
+      "trade_date": "20250217",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010240033",
+      "symbol": "طشستا1024",
+      "trade_date": "20250218",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010240033",
+      "symbol": "طشستا1024",
+      "trade_date": "20250219",
+      "expected_trades": 47,
+      "raw_ticks": 47
+    },
+    {
+      "ins_code": "91010250034",
+      "symbol": "ضشستا1025",
+      "trade_date": "20250215",
+      "expected_trades": 47,
+      "raw_ticks": 47
+    },
+    {
+      "ins_code": "91010250034",
+      "symbol": "ضشستا1025",
+      "trade_date": "20250216",
+      "expected_trades": 59,
+      "raw_ticks": 59
+    },
+    {
+      "ins_code": "91010250034",
+      "symbol": "ضشستا1025",
+      "trade_date": "20250217",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010250034",
+      "symbol": "ضشستا1025",
+      "trade_date": "20250218",
+      "expected_trades": 44,
+      "raw_ticks": 44
+    },
+    {
+      "ins_code": "91010250034",
+      "symbol": "ضشستا1025",
+      "trade_date": "20250219",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010260035",
+      "symbol": "طشستا1026",
+      "trade_date": "20250215",
+      "expected_trades": 62,
+      "raw_ticks": 62
+    },
+    {
+      "ins_code": "91010260035",
+      "symbol": "طشستا1026",
+      "trade_date": "20250216",
+      "expected_trades": 59,
+      "raw_ticks": 59
+    },
+    {
+      "ins_code": "91010260035",
+      "symbol": "طشستا1026",
+      "trade_date": "20250217",
+      "expected_trades": 64,
+      "raw_ticks": 64
+    },
+    {
+      "ins_code": "91010260035",
+      "symbol": "طشستا1026",
+      "trade_date": "20250218",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010260035",
+      "symbol": "طشستا1026",
+      "trade_date": "20250219",
+      "expected_trades": 47,
+      "raw_ticks": 47
+    },
+    {
+      "ins_code": "91010270036",
+      "symbol": "ضشستا1027",
+      "trade_date": "20250215",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010270036",
+      "symbol": "ضشستا1027",
+      "trade_date": "20250216",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010270036",
+      "symbol": "ضشستا1027",
+      "trade_date": "20250217",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010270036",
+      "symbol": "ضشستا1027",
+      "trade_date": "20250218",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010270036",
+      "symbol": "ضشستا1027",
+      "trade_date": "20250219",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010280037",
+      "symbol": "طشستا1028",
+      "trade_date": "20250215",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010280037",
+      "symbol": "طشستا1028",
+      "trade_date": "20250216",
+      "expected_trades": 49,
+      "raw_ticks": 49
+    },
+    {
+      "ins_code": "91010280037",
+      "symbol": "طشستا1028",
+      "trade_date": "20250217",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010280037",
+      "symbol": "طشستا1028",
+      "trade_date": "20250218",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010280037",
+      "symbol": "طشستا1028",
+      "trade_date": "20250219",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010290038",
+      "symbol": "ضشستا029",
+      "trade_date": "20250215",
+      "expected_trades": 43,
+      "raw_ticks": 43
+    },
+    {
+      "ins_code": "91010290038",
+      "symbol": "ضشستا029",
+      "trade_date": "20250216",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010300039",
+      "symbol": "طشستا030",
+      "trade_date": "20250215",
+      "expected_trades": 47,
+      "raw_ticks": 47
+    },
+    {
+      "ins_code": "91010300039",
+      "symbol": "طشستا030",
+      "trade_date": "20250216",
+      "expected_trades": 65,
+      "raw_ticks": 65
+    },
+    {
+      "ins_code": "91010310040",
+      "symbol": "ضفملی1031",
+      "trade_date": "20250215",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010310040",
+      "symbol": "ضفملی1031",
+      "trade_date": "20250216",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010310040",
+      "symbol": "ضفملی1031",
+      "trade_date": "20250217",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010310040",
+      "symbol": "ضفملی1031",
+      "trade_date": "20250218",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010310040",
+      "symbol": "ضفملی1031",
+      "trade_date": "20250219",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010320041",
+      "symbol": "طفملی1032",
+      "trade_date": "20250215",
+      "expected_trades": 53,
+      "raw_ticks": 53
+    },
+    {
+      "ins_code": "91010320041",
+      "symbol": "طفملی1032",
+      "trade_date": "20250216",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010320041",
+      "symbol": "طفملی1032",
+      "trade_date": "20250217",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010320041",
+      "symbol": "طفملی1032",
+      "trade_date": "20250218",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010320041",
+      "symbol": "طفملی1032",
+      "trade_date": "20250219",
+      "expected_trades": 60,
+      "raw_ticks": 60
+    },
+    {
+      "ins_code": "91010330042",
+      "symbol": "ضفملی1033",
+      "trade_date": "20250215",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010330042",
+      "symbol": "ضفملی1033",
+      "trade_date": "20250216",
+      "expected_trades": 58,
+      "raw_ticks": 58
+    },
+    {
+      "ins_code": "91010330042",
+      "symbol": "ضفملی1033",
+      "trade_date": "20250217",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010330042",
+      "symbol": "ضفملی1033",
+      "trade_date": "20250218",
+      "expected_trades": 61,
+      "raw_ticks": 61
+    },
+    {
+      "ins_code": "91010330042",
+      "symbol": "ضفملی1033",
+      "trade_date": "20250219",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010340043",
+      "symbol": "طفملی1034",
+      "trade_date": "20250215",
+      "expected_trades": 66,
+      "raw_ticks": 66
+    },
+    {
+      "ins_code": "91010340043",
+      "symbol": "طفملی1034",
+      "trade_date": "20250216",
+      "expected_trades": 64,
+      "raw_ticks": 64
+    },
+    {
+      "ins_code": "91010340043",
+      "symbol": "طفملی1034",
+      "trade_date": "20250217",
+      "expected_trades": 43,
+      "raw_ticks": 43
+    },
+    {
+      "ins_code": "91010340043",
+      "symbol": "طفملی1034",
+      "trade_date": "20250218",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010340043",
+      "symbol": "طفملی1034",
+      "trade_date": "20250219",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010350044",
+      "symbol": "ضفملی035",
+      "trade_date": "20250215",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010350044",
+      "symbol": "ضفملی035",
+      "trade_date": "20250216",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010360045",
+      "symbol": "طفملی036",
+      "trade_date": "20250215",
+      "expected_trades": 52,
+      "raw_ticks": 52
+    },
+    {
+      "ins_code": "91010360045",
+      "symbol": "طفملی036",
+      "trade_date": "20250216",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010370046",
+      "symbol": "ضوبمل1037",
+      "trade_date": "20250215",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010370046",
+      "symbol": "ضوبمل1037",
+      "trade_date": "20250216",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010370046",
+      "symbol": "ضوبمل1037",
+      "trade_date": "20250217",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010370046",
+      "symbol": "ضوبمل1037",
+      "trade_date": "20250218",
+      "expected_trades": 59,
+      "raw_ticks": 59
+    },
+    {
+      "ins_code": "91010370046",
+      "symbol": "ضوبمل1037",
+      "trade_date": "20250219",
+      "expected_trades": 53,
+      "raw_ticks": 53
+    },
+    {
+      "ins_code": "91010380047",
+      "symbol": "طوبمل1038",
+      "trade_date": "20250215",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010380047",
+      "symbol": "طوبمل1038",
+      "trade_date": "20250216",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010380047",
+      "symbol": "طوبمل1038",
+      "trade_date": "20250217",
+      "expected_trades": 63,
+      "raw_ticks": 63
+    },
+    {
+      "ins_code": "91010380047",
+      "symbol": "طوبمل1038",
+      "trade_date": "20250218",
+      "expected_trades": 51,
+      "raw_ticks": 51
+    },
+    {
+      "ins_code": "91010380047",
+      "symbol": "طوبمل1038",
+      "trade_date": "20250219",
+      "expected_trades": 54,
+      "raw_ticks": 54
+    },
+    {
+      "ins_code": "91010390048",
+      "symbol": "ضوبمل1039",
+      "trade_date": "20250215",
+      "expected_trades": 63,
+      "raw_ticks": 63
+    },
+    {
+      "ins_code": "91010390048",
+      "symbol": "ضوبمل1039",
+      "trade_date": "20250216",
+      "expected_trades": 48,
+      "raw_ticks": 48
+    },
+    {
+      "ins_code": "91010390048",
+      "symbol": "ضوبمل1039",
+      "trade_date": "20250217",
+      "expected_trades": 48,
+      "raw_ticks": 48
+    },
+    {
+      "ins_code": "91010390048",
+      "symbol": "ضوبمل1039",
+      "trade_date": "20250218",
+      "expected_trades": 56,
+      "raw_ticks": 56
+    },
+    {
+      "ins_code": "91010390048",
+      "symbol": "ضوبمل1039",
+      "trade_date": "20250219",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010400049",
+      "symbol": "طوبمل1040",
+      "trade_date": "20250215",
+      "expected_trades": 58,
+      "raw_ticks": 58
+    },
+    {
+      "ins_code": "91010400049",
+      "symbol": "طوبمل1040",
+      "trade_date": "20250216",
+      "expected_trades": 62,
+      "raw_ticks": 62
+    },
+    {
+      "ins_code": "91010400049",
+      "symbol": "طوبمل1040",
+      "trade_date": "20250217",
+      "expected_trades": 55,
+      "raw_ticks": 55
+    },
+    {
+      "ins_code": "91010400049",
+      "symbol": "طوبمل1040",
+      "trade_date": "20250218",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010400049",
+      "symbol": "طوبمل1040",
+      "trade_date": "20250219",
+      "expected_trades": 53,
+      "raw_ticks": 53
+    },
+    {
+      "ins_code": "91010410050",
+      "symbol": "ضوبمل041",
+      "trade_date": "20250215",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    },
+    {
+      "ins_code": "91010410050",
+      "symbol": "ضوبمل041",
+      "trade_date": "20250216",
+      "expected_trades": 60,
+      "raw_ticks": 60
+    },
+    {
+      "ins_code": "91010420051",
+      "symbol": "طوبمل042",
+      "trade_date": "20250215",
+      "expected_trades": 48,
+      "raw_ticks": 48
+    },
+    {
+      "ins_code": "91010420051",
+      "symbol": "طوبمل042",
+      "trade_date": "20250216",
+      "expected_trades": 57,
+      "raw_ticks": 57
+    }
+  ],
+  "stats": {
+    "underlyings_count": 25,
+    "contracts_count": 42,
+    "raw_files_written": 205,
+    "total_expected_ticks": 9704,
+    "total_saved_ticks": 9703,
+    "overall_match_pct": 99.9897
+  }
+}

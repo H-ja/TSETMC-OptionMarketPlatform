@@ -165,8 +165,8 @@ tsetmc_phase1/
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-github-repo-url>
-cd tsetmc_phase1
+git clone <github-repo-url>
+cd <cloned repo>
 ```
 
 ### 2. Configure Environment Variables

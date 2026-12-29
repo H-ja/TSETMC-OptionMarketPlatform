@@ -247,6 +247,7 @@ PARQUET_DATA_DIR = Path(os.getenv("PARQUET_DATA_DIR", str(DATA_ROOT / "parquet")
 FIXTURES_DIR = Path(os.getenv("FIXTURES_DIR", str(DATA_ROOT / "fixtures")))
 QUALITY_REPORTS_DIR = Path(os.getenv("QUALITY_REPORTS_DIR", str(DATA_ROOT / "quality")))
 SNAPSHOT_DIR = Path(os.getenv("SNAPSHOT_DIR", str(DATA_ROOT / "snapshot")))
+ML_ARTIFACTS_DIR = Path(os.getenv("ML_ARTIFACTS_DIR", str(DATA_ROOT / "ml")))
 
 # Auto catch-up catchup policy when visitors open/refresh the website
 AUTO_CATCHUP_ON_VISIT = _env_bool("AUTO_CATCHUP_ON_VISIT", True)

@@ -43,6 +43,7 @@ services:
       PARQUET_DATA_DIR: /app/data/parquet
       FIXTURES_DIR: /app/data/fixtures
       QUALITY_REPORTS_DIR: /app/data/quality
+      ML_ARTIFACTS_DIR: /app/data/ml
       TSETMC_BASE_URL: ${TSETMC_BASE_URL:-https://cdn.tsetmc.com}
       TSETMC_WEB_URL: ${TSETMC_WEB_URL:-https://main.tsetmc.com}
       CRAWLER_RATE_LIMIT_RPS: ${CRAWLER_RATE_LIMIT_RPS:-2.0}
@@ -107,6 +108,7 @@ services:
       PARQUET_DATA_DIR: /app/data/parquet
       FIXTURES_DIR: /app/data/fixtures
       QUALITY_REPORTS_DIR: /app/data/quality
+      ML_ARTIFACTS_DIR: /app/data/ml
       TSETMC_BASE_URL: ${TSETMC_BASE_URL:-https://cdn.tsetmc.com}
       TSETMC_WEB_URL: ${TSETMC_WEB_URL:-https://main.tsetmc.com}
       CRAWLER_RATE_LIMIT_RPS: ${CRAWLER_RATE_LIMIT_RPS:-2.0}

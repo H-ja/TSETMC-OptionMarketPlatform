@@ -1,0 +1,202 @@
+{
+  "generated_at_utc": "2026-12-29T22:45:17.766813+00:00",
+  "metadata_source": "postgresql",
+  "readiness_status": "READY",
+  "date_filter": {
+    "start_date": null,
+    "end_date": null
+  },
+  "config_summary": {
+    "horizon_minutes": 30,
+    "snapshot_step_minutes": 5,
+    "first_snapshot_offset_minutes": 5,
+    "snapshots_per_contract_day": 36,
+    "session_bounds_tehran": "09:00-12:30",
+    "cutoff_time_tehran": "12:00",
+    "train_ratio": 0.6,
+    "calibration_ratio": 0.2,
+    "test_ratio": 0.2,
+    "min_required_trading_days": 5,
+    "recommended_trading_days": 15,
+    "random_seed": 42
+  },
+  "catalog_summary": {
+    "underlying_count": 63,
+    "contract_count": 7503,
+    "parquet_tick_count": 8944,
+    "raw_only_tick_count": 46843,
+    "total_tick_sources_count": 55787,
+    "option_parquet_tick_count": 473,
+    "option_raw_only_tick_count": 43794,
+    "option_total_tick_count": 44267,
+    "underlying_parquet_tick_count": 8471,
+    "underlying_raw_only_tick_count": 3049,
+    "underlying_total_tick_count": 11520,
+    "option_tick_partition_count": 44267,
+    "underlying_tick_partition_count": 11520,
+    "unmatched_parquet_partition_count": 308,
+    "unmatched_raw_only_file_count": 1447,
+    "unmatched_tick_partition_count": 1755,
+    "available_option_dates_count": 372,
+    "min_option_date": "20230325",
+    "max_option_date": "20261129",
+    "crawl_task_counts": {
+      "OPTION": {
+        "COMPLETED": 44267,
+        "PENDING": 17722,
+        "SKIPPED_NO_TRADES": 85854
+      },
+      "UNDERLYING": {
+        "COMPLETED": 13094,
+        "PENDING": 1550,
+        "SKIPPED_NO_TRADES": 2151
+      }
+    }
+  },
+  "universe_summary": {
+    "traded_contract_days": 44267,
+    "zero_trade_contract_days": 73919,
+    "total_active_contract_days": 118186,
+    "zero_trade_share_pct": 62.54,
+    "estimated_stage2_snapshot_rows": 4254696
+  },
+  "recent_10_days": [
+    {
+      "trade_date": "20261116",
+      "traded_contracts": 290,
+      "zero_trade_contracts": 175,
+      "total_active_contracts": 465,
+      "zero_trade_share_pct": 37.63,
+      "estimated_snapshot_rows": 16740
+    },
+    {
+      "trade_date": "20261117",
+      "traded_contracts": 259,
+      "zero_trade_contracts": 206,
+      "total_active_contracts": 465,
+      "zero_trade_share_pct": 44.3,
+      "estimated_snapshot_rows": 16740
+    },
+    {
+      "trade_date": "20261118",
+      "traded_contracts": 288,
+      "zero_trade_contracts": 186,
+      "total_active_contracts": 474,
+      "zero_trade_share_pct": 39.24,
+      "estimated_snapshot_rows": 17064
+    },
+    {
+      "trade_date": "20261121",
+      "traded_contracts": 327,
+      "zero_trade_contracts": 142,
+      "total_active_contracts": 469,
+      "zero_trade_share_pct": 30.28,
+      "estimated_snapshot_rows": 16884
+    },
+    {
+      "trade_date": "20261122",
+      "traded_contracts": 341,
+      "zero_trade_contracts": 127,
+      "total_active_contracts": 468,
+      "zero_trade_share_pct": 27.14,
+      "estimated_snapshot_rows": 16848
+    },
+    {
+      "trade_date": "20261123",
+      "traded_contracts": 348,
+      "zero_trade_contracts": 121,
+      "total_active_contracts": 469,
+      "zero_trade_share_pct": 25.8,
+      "estimated_snapshot_rows": 16884
+    },
+    {
+      "trade_date": "20261124",
+      "traded_contracts": 345,
+      "zero_trade_contracts": 143,
+      "total_active_contracts": 488,
+      "zero_trade_share_pct": 29.3,
+      "estimated_snapshot_rows": 17568
+    },
+    {
+      "trade_date": "20261125",
+      "traded_contracts": 377,
+      "zero_trade_contracts": 111,
+      "total_active_contracts": 488,
+      "zero_trade_share_pct": 22.75,
+      "estimated_snapshot_rows": 17568
+    },
+    {
+      "trade_date": "20261128",
+      "traded_contracts": 359,
+      "zero_trade_contracts": 75,
+      "total_active_contracts": 434,
+      "zero_trade_share_pct": 17.28,
+      "estimated_snapshot_rows": 15624
+    },
+    {
+      "trade_date": "20261129",
+      "traded_contracts": 366,
+      "zero_trade_contracts": 67,
+      "total_active_contracts": 433,
+      "zero_trade_share_pct": 15.47,
+      "estimated_snapshot_rows": 15588
+    }
+  ],
+  "chronological_split_preview": {
+    "valid": true,
+    "total_days": 372,
+    "train": {
+      "day_count": 223,
+      "start_date": "20230325",
+      "end_date": "20240220",
+      "ratio_actual": 0.5995
+    },
+    "calibration": {
+      "day_count": 74,
+      "start_date": "20240221",
+      "end_date": "20260815",
+      "ratio_actual": 0.1989
+    },
+    "test": {
+      "day_count": 75,
+      "start_date": "20260816",
+      "end_date": "20261129",
+      "ratio_actual": 0.2016
+    }
+  },
+  "tick_microstructure_sample": {
+    "requested_max_sample_files": 500,
+    "available_partitions": 44267,
+    "sampled_partitions": 500,
+    "sampled_parquet_partitions": 9,
+    "sampled_raw_partitions": 491,
+    "unreadable_partitions": 0,
+    "total_clean_ticks_sampled": 96176,
+    "total_inter_trade_gaps": 95682,
+    "ticks_per_day_percentiles": {
+      "min": 0.0,
+      "p10": 1.0,
+      "p25": 3.0,
+      "p50": 14.0,
+      "p75": 77.0,
+      "p90": 382.5,
+      "p95": 726.65,
+      "p99": 3982.5,
+      "max": 9766.0,
+      "mean": 192.35
+    },
+    "inter_trade_gap_minutes_percentiles": {
+      "min": 0.0,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p50": 0.02,
+      "p75": 0.13,
+      "p90": 0.72,
+      "p95": 2.07,
+      "p99": 13.14,
+      "max": 188.37,
+      "mean": 0.64
+    },
+    "pct_gaps_over_30m": 0.37
+  }
+}

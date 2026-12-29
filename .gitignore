@@ -18,3 +18,10 @@ db.sqlite3
 .ruff_cache/
 .venv/
 venv/
+
+# Phase 2 ML artifacts (ignore heavy intermediates, allow portable model & reports)
+data/ml/*.parquet
+data/ml/cache/
+!data/ml/liquidity_model_bundle.joblib
+!data/ml/evaluation_report.json
+!data/ml/data_audit_report.json

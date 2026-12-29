@@ -9,6 +9,7 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     libpq-dev \
+    libgomp1 \
     curl \
     && rm -rf /var/lib/apt/lists/*
 
@@ -19,8 +20,9 @@ RUN pip install --no-cache-dir --upgrade pip && \
 COPY backend /app/backend
 COPY crawler /app/crawler
 COPY etl /app/etl
+COPY ml /app/ml
 
-RUN mkdir -p /app/data/raw /app/data/parquet /app/data/fixtures /app/data/quality && \
+RUN mkdir -p /app/data/raw /app/data/parquet /app/data/fixtures /app/data/quality /app/data/ml && \
     sed -i 's/\r$//' /app/backend/entrypoint.sh && \
     chmod +x /app/backend/entrypoint.sh
 
